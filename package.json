@@ -1,0 +1,9 @@
+{
+  "name": "my-backend",
+  "version": "1.0.0",
+  "description": "Менің бэкендім",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
